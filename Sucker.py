@@ -27,4 +27,4 @@ async def sucker(ctx):
             # Skips channels where the bot doesn't have permission to talk/create threads
             continue
 
-bot.run('MTQ1MDc5MjgxNzMwNjYzNjM2OA.GSBSR5.0gSQzpuUeKv6otTDQuLSsYu1AvkJmKXHEN6t4g')
+bot.run('')
